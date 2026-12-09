@@ -4,14 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Iuran Warga Perumnas</title>
+  <style>
+    /* Menghilangkan margin bawaan browser */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background-color: #667eea; /* Warna background agar tidak putih polos saat loading */
+    }
+    
+    /* Membuat iframe memenuhi 100% layar */
+    .iframe-container {
+      width: 100vw;
+      height: 100vh;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
 </head>
 <body>
   <div class="iframe-container">
-	<iframe id="app"
-         src="https://script.google.com/macros/s/AKfycbzqO9p1Mbs-PqaB0jhBjfgpxzQwZd_wGmOwADtEIYh5hGqofdQesZnAJPSVI56S1TQZ_A/exec"
-	 scrolling="yes"
-         allowfullscreen="true"
-         webkitallowfullscreen="true">
+    <iframe id="app"
+            src="https://script.google.com/macros/s/AKfycbzqO9p1Mbs-PqaB0jhBjfgpxzQwZd_wGmOwADtEIYh5hGqofdQesZnAJPSVI56S1TQZ_A/exec"
+            scrolling="yes"
+            allowfullscreen="true"
+            webkitallowfullscreen="true">
+    </iframe>
   </div>
 </body>
 </html>
